@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.12.1'
-      - run: unzip mobwheel-0.2.zip
+      - run: unzip mobwheel-0.2.1-patched-source.zip
       - run: gradle build --stacktrace
         working-directory: mobwheel
       - uses: actions/upload-artifact@v4
